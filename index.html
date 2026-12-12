@@ -31,9 +31,9 @@
     <p>앱은 이용자가 자신의 배변 상태를 기록하고 관리할 수 있도록 다음 정보를 처리합니다.</p>
     <ul><li>배변 기록 날짜 및 시간</li><li>배변 형태 및 색상</li><li>배변 시 느낌 및 소요시간</li><li>이용자가 직접 작성한 메모</li><li>이용자가 촬영하거나 선택한 사진</li><li>이용자가 직접 작성한 그림</li><li>기록 및 첨부파일 관리를 위한 내부 식별정보</li></ul>
     <p>사용자가 선택적으로 입력하는 기록에는 배변하지 않은 날에 대한 기록과 배변 시 출혈 여부(있음, 없음, 잘 모르겠음)가 포함됩니다. 기존에 저장한 생리 여부(생리 중, 생리 중 아님)도 보존됩니다.</p>
-    <p>앱 v1.3.0부터 이용자는 몸 상태 및 생활 습관을 나타내는 16개 태그를 선택적으로 기록할 수 있습니다. 태그에는 생리, 커피, 음주, 매운 음식, 기름진 음식, 유제품, 채소 섭취, 물 많이 마심, 물 적게 마심, 운동, 수면 부족, 스트레스, 여행, 약 복용, 유산균 복용 및 과식이 포함됩니다. 기존에 저장된 기타 태그는 보존되며 기록 조회와 ZIP 파일 및 PDF 보고서 내보내기에 포함될 수 있습니다.</p>
-    <p>선택한 태그와 기존 생리 여부는 다른 기록과 함께 기기 내부에 저장·처리되며, 기록의 조회·수정·삭제 및 백업 파일 생성에 사용됩니다. 요일·시간대별 통계는 이용자가 기록한 배변 날짜와 시간을 기기에서 집계합니다.</p>
-    <p>이러한 정보는 기록 저장, 조회, 수정, 삭제, 통계 표시 및 백업 파일 생성 기능을 제공하기 위해 사용됩니다.</p>
+    <p>앱 v1.3.0부터 이용자는 몸 상태 및 생활 습관을 나타내는 16개 태그를 선택적으로 기록할 수 있습니다. 태그에는 생리, 커피, 음주, 매운 음식, 기름진 음식, 유제품, 채소 섭취, 물 많이 마심, 물 적게 마심, 운동, 수면 부족, 스트레스, 여행, 약 복용, 유산균 복용 및 과식이 포함됩니다. 기존에 저장된 기타 태그는 보존되며 기록 조회와 PDF 내보내기에 포함될 수 있습니다. 과거 버전에서 생성한 ZIP 백업에도 포함될 수 있습니다.</p>
+    <p>선택한 태그와 기존 생리 여부는 다른 기록과 함께 기기 내부에 저장·처리되며, 기록의 조회·수정·삭제 및 PDF 내보내기에 사용됩니다. 요일·시간대별 통계는 이용자가 기록한 배변 날짜와 시간을 기기에서 집계합니다.</p>
+    <p>이러한 정보는 기록 저장, 조회, 수정, 삭제, 통계 표시 및 PDF 내보내기 기능을 제공하기 위해 사용됩니다.</p>
     <p>앱은 회원가입이나 로그인을 요구하지 않으며, 이용자의 배변 기록을 운영자의 서버로 자동 전송하지 않습니다.</p>
 
     <h2>제2조. 정보의 저장 및 보관</h2>
@@ -45,16 +45,15 @@
     <p>앱은 이용자가 배변 기록에 사진을 첨부할 수 있도록 카메라 또는 사진 라이브러리 접근 권한을 요청할 수 있습니다. 해당 권한은 이용자가 직접 사진을 촬영하거나 선택하는 기능에 사용됩니다.</p>
     <p>이용자는 기기의 설정에서 관련 권한을 변경할 수 있습니다. 앱은 사진 첨부 기능을 위해 마이크 접근 권한을 요청하지 않습니다.</p>
 
-    <h2>제4조. 백업 파일 생성 및 공유</h2>
-    <p>이용자는 앱에서 자신의 배변 기록을 ZIP 파일로 백업할 수 있습니다. 백업 파일에는 다음 정보가 포함될 수 있습니다.</p>
-    <ul><li>배변 기록 및 메모</li><li>선택한 몸 상태 및 생활 습관 태그와 기존 생리 여부</li><li>사진 및 그림</li><li>기록 내용을 정리한 PDF 보고서</li><li>백업 생성 시각, 파일 목록 및 무결성 확인 정보</li></ul>
-    <p>백업 ZIP 파일과 그 안의 PDF 보고서에는 선택한 태그와 기존 생리 여부가 포함될 수 있습니다. 백업 파일은 이용자의 기기에서 생성되며, 이용자가 iOS 공유 기능을 통해 기기 또는 외부 저장 위치와 공유 대상을 직접 선택합니다.</p>
-    <p class="note"><strong>ZIP 파일과 PDF 보고서는 별도의 비밀번호 또는 파일 자체 암호화 기능으로 보호되지 않습니다.</strong> 따라서 건강 관련 정보가 포함된 백업 파일을 외부에 저장하거나 다른 사람에게 전달할 때에는 주의가 필요합니다.</p>
-    <p>백업에 포함되는 SHA-256 해시 정보는 파일의 손상 여부를 확인하기 위한 것으로, 암호화 기능을 의미하지 않습니다.</p>
+    <h2>제4조. 기록 내보내기 및 공유</h2>
+    <p>앱 v1.3.0부터 이용자는 배변 기록을 하나의 PDF 파일로 내보낼 수 있습니다. PDF에는 배변 기록과 메모, 선택한 몸 상태 및 생활 습관 태그와 기존 생리 여부, 사진 및 그림이 포함될 수 있습니다. PDF는 기록의 보관 및 열람용이며 앱 내 데이터 복원에는 사용할 수 없습니다.</p>
+    <p>PDF는 이용자의 기기에서 생성되며, 이용자가 iOS 공유 기능을 통해 저장 위치 또는 공유 대상을 직접 선택합니다.</p>
+    <p class="note"><strong>PDF는 별도의 비밀번호 또는 파일 자체 암호화 기능으로 보호되지 않습니다.</strong> 건강 관련 정보가 포함된 파일을 외부에 저장하거나 다른 사람에게 전달할 때 주의가 필요합니다.</p>
+    <p>과거 앱 버전에서 생성한 ZIP 백업과 그 안의 PDF도 암호화되지 않습니다. 기존 ZIP의 SHA-256 해시 정보는 파일 손상 확인용이며 암호화가 아닙니다. 기존 ZIP 파일은 안전하게 보관해 주세요.</p>
 
     <h2>제5조. 외부 전송 및 제3자 제공</h2>
     <p>운영자는 앱에 저장된 이용자의 배변 기록, 사진 및 그림을 자체 서버로 수집하거나 제3자에게 자동 제공하지 않습니다.</p>
-    <p>이용자가 직접 iOS 공유 기능을 사용하여 백업 파일을 다른 서비스로 전송하거나 외부 저장소에 보관하는 경우, 해당 서비스의 개인정보 처리방침 및 보안 정책이 적용될 수 있습니다.</p>
+    <p>이용자가 직접 iOS 공유 기능을 사용하여 내보낸 PDF 또는 기존 백업 파일을 다른 서비스로 전송하거나 외부 저장소에 보관하는 경우, 해당 서비스의 개인정보 처리방침 및 보안 정책이 적용될 수 있습니다.</p>
 
     <h2>제6조. 외부 분석 및 광고 서비스</h2>
     <p>현재 앱에는 이용자의 배변 기록을 수집하기 위한 외부 분석 SDK, 광고 SDK 또는 외부 오류 수집 서비스가 포함되어 있지 않습니다. 향후 이러한 기능을 도입하거나 정보 처리 방식이 변경되는 경우 개인정보 처리방침을 변경하여 안내합니다.</p>
@@ -62,12 +61,12 @@
     <h2>제7조. 정보의 수정 및 삭제</h2>
     <p>이용자는 앱 내에서 자신의 기록을 직접 조회, 수정 및 삭제할 수 있습니다.</p>
     <ul><li><strong>기록 삭제:</strong> 기록 상세 화면에서 ‘기록 삭제하기’를 선택하고 삭제를 확인합니다.</li><li><strong>첨부파일 삭제:</strong> 기록 수정 화면에서 사진 또는 그림을 삭제한 뒤 저장합니다.</li><li><strong>접근 권한 변경:</strong> iPhone 설정에서 앱의 카메라 및 사진 접근 권한을 변경할 수 있습니다.</li></ul>
-    <p>기록 삭제 시 앱은 해당 기록 및 관련 관리 대상 첨부파일의 삭제를 처리합니다. 다만 사진 라이브러리에 보관된 원본 사진, 이용자가 외부에 저장하거나 공유한 백업 파일, 기기 백업에 포함된 사본 등은 앱 내 삭제 기능으로 제거되지 않습니다.</p>
+    <p>기록 삭제 시 앱은 해당 기록 및 관련 관리 대상 첨부파일의 삭제를 처리합니다. 다만 사진 라이브러리에 보관된 원본 사진, 이용자가 외부에 저장하거나 공유한 PDF 및 기존 백업 파일, 기기 백업에 포함된 사본 등은 앱 내 삭제 기능으로 제거되지 않습니다.</p>
     <p>일부 임시 파일이나 첨부파일은 기기 상태 또는 삭제 처리 오류로 인해 즉시 제거되지 않을 수 있습니다.</p>
 
     <h2>제8조. 정보 보호</h2>
     <p>앱은 이용자의 배변 기록을 기본적으로 기기 내부에 저장하며, 운영자 서버를 통한 자동 동기화 기능을 제공하지 않습니다.</p>
-    <p>다만 앱 내부 저장 데이터에 별도의 앱 전용 암호화 기능이 적용되는 것은 아니며, 이용자는 기기의 잠금 및 보안 설정을 적절히 관리할 것을 권장합니다. 특히 외부로 내보낸 ZIP/PDF 백업 파일은 암호화되지 않으므로 안전한 장소에 보관해야 합니다.</p>
+    <p>다만 앱 내부 저장 데이터에 별도의 앱 전용 암호화 기능이 적용되는 것은 아니며, 이용자는 기기의 잠금 및 보안 설정을 적절히 관리할 것을 권장합니다. 특히 외부로 내보낸 PDF와 기존 ZIP 백업 파일은 암호화되지 않으므로 안전한 장소에 보관해야 합니다.</p>
 
     <h2>제9조. 개인정보 관련 문의</h2>
     <p>개인정보 처리, 앱 이용 및 정보 삭제에 관한 문의는 아래 연락처로 접수할 수 있습니다.</p>
@@ -90,9 +89,9 @@
     <p>To allow users to record and manage their bowel movements, the App processes the following information:</p>
     <ul><li>Dates and times of bowel movement records</li><li>Stool type and color</li><li>How the user felt during a bowel movement and the time spent</li><li>Notes written by the user</li><li>Photos taken or selected by the user</li><li>Drawings created by the user</li><li>Internal identifiers used to manage records and attachments</li></ul>
     <p>Information that users may optionally record includes days without a bowel movement and bleeding during bowel movements (yes, no, or unsure). Previously saved menstrual status (menstruating or not menstruating) is also preserved.</p>
-    <p>Starting with App version 1.3.0, users may optionally select from 16 body and lifestyle tags: menstruation, coffee, alcohol, spicy food, greasy food, dairy, vegetables, increased water intake, low water intake, exercise, lack of sleep, stress, travel, medication, probiotics, and overeating. Previously saved Other tags are preserved and may appear when viewing records and in exported ZIP files and PDF reports.</p>
-    <p>Selected tags and previously saved menstrual status are stored and processed on the device with other records and are used to view, edit, delete, and create backups of those records. Day-of-week and time-of-day statistics are calculated on the device from the bowel movement dates and times entered by the user.</p>
-    <p>This information is used to provide record storage, viewing, editing, deletion, statistics, and backup file creation features.</p>
+    <p>Starting with App version 1.3.0, users may optionally select from 16 body and lifestyle tags: menstruation, coffee, alcohol, spicy food, greasy food, dairy, vegetables, increased water intake, low water intake, exercise, lack of sleep, stress, travel, medication, probiotics, and overeating. Previously saved Other tags are preserved and may appear when viewing records and in exported PDF reports and ZIP backups created by earlier versions.</p>
+    <p>Selected tags and previously saved menstrual status are stored and processed on the device with other records and are used to view, edit, delete, and export those records as a PDF. Day-of-week and time-of-day statistics are calculated on the device from the bowel movement dates and times entered by the user.</p>
+    <p>This information is used to provide record storage, viewing, editing, deletion, statistics, and PDF export features.</p>
     <p>The App does not require account registration or login and does not automatically send users’ bowel movement records to the Operator’s servers.</p>
 
     <h2>Article 2. Storage and Retention of Information</h2>
@@ -104,16 +103,15 @@
     <p>The App may request access to the camera or photo library so users can attach photos to bowel movement records. These permissions are used when users choose to take or select photos themselves.</p>
     <p>Users can change the relevant permissions in their device settings. The App does not request microphone access for photo attachment features.</p>
 
-    <h2>Article 4. Backup File Creation and Sharing</h2>
-    <p>Users can back up their bowel movement records as a ZIP file within the App. Backup files may contain:</p>
-    <ul><li>Bowel movement records and notes</li><li>Selected body and lifestyle tags and previously saved menstrual status</li><li>Photos and drawings</li><li>A PDF report summarizing recorded information</li><li>Backup creation time, file lists, and integrity verification information</li></ul>
-    <p>The backup ZIP and its PDF report may include selected tags and previously saved menstrual status. Backup files are created on the user’s device. Users choose a storage location on the device or elsewhere, or a sharing destination, through the iOS sharing feature.</p>
-    <p class="note"><strong>ZIP files and PDF reports are not protected by a separate password or file-level encryption.</strong> Users should therefore exercise caution when storing backup files containing health-related information outside their devices or sending them to other people.</p>
-    <p>SHA-256 hash information included in a backup is intended to check whether files have been damaged; it does not constitute encryption.</p>
+    <h2>Article 4. Record Export and Sharing</h2>
+    <p>Starting with App version 1.3.0, users can export their bowel movement records as a single PDF file. The PDF may contain bowel movement records and notes, selected body and lifestyle tags and previously saved menstrual status, photos, and drawings. The PDF is for keeping and viewing records and cannot be used to restore data in the App.</p>
+    <p>The PDF is created on the user’s device. Users choose where to save or share it through the iOS sharing feature.</p>
+    <p class="note"><strong>The PDF is not protected by a separate password or file-level encryption.</strong> Users should exercise caution when storing files containing health-related information outside their devices or sharing them with other people.</p>
+    <p>ZIP backups created by earlier App versions and the PDFs inside them are also unencrypted. SHA-256 hash information in existing ZIP backups checks for file damage and is not encryption. Keep existing ZIP files in a secure place.</p>
 
     <h2>Article 5. External Transfers and Disclosure to Third Parties</h2>
     <p>The Operator does not collect users’ bowel movement records, photos, or drawings stored in the App on the Operator’s own servers or automatically disclose them to third parties.</p>
-    <p>If a user chooses to send a backup file to another service using the iOS sharing feature or store it in external storage, the privacy policy and security practices of that service may apply.</p>
+    <p>If a user chooses to send an exported PDF or existing backup file to another service using the iOS sharing feature or store it in external storage, the privacy policy and security practices of that service may apply.</p>
 
     <h2>Article 6. Third-Party Analytics and Advertising Services</h2>
     <p>The App currently does not include third-party analytics SDKs, advertising SDKs, or external error-reporting services intended to collect users’ bowel movement records. If such features are introduced in the future or information processing practices change, this Privacy Policy will be updated to inform users.</p>
@@ -121,12 +119,12 @@
     <h2>Article 7. Editing and Deleting Information</h2>
     <p>Users can directly view, edit, and delete their records within the App.</p>
     <ul><li><strong>Deleting records:</strong> Select “Delete Record” on the record details screen and confirm deletion.</li><li><strong>Deleting attachments:</strong> Remove a photo or drawing on the record editing screen and save the changes.</li><li><strong>Changing access permissions:</strong> Change the App’s camera and photo access permissions in iPhone Settings.</li></ul>
-    <p>When a record is deleted, the App processes the deletion of that record and the related attachments it manages. However, original photos in the photo library, backup files saved or shared outside the App, and copies included in device backups are not removed by the App’s in-app deletion feature.</p>
+    <p>When a record is deleted, the App processes the deletion of that record and the related attachments it manages. However, original photos in the photo library, PDF files and existing backups saved or shared outside the App, and copies included in device backups are not removed by the App’s in-app deletion feature.</p>
     <p>Some temporary files or attachments may not be removed immediately because of device conditions or errors during deletion.</p>
 
     <h2>Article 8. Information Security</h2>
     <p>The App generally stores users’ bowel movement records on their devices and does not provide automatic synchronization through the Operator’s servers.</p>
-    <p>However, no separate App-specific encryption feature is applied to data stored within the App. Users are encouraged to manage their device lock and security settings appropriately. In particular, exported ZIP/PDF backup files are not encrypted and should be stored in a secure location.</p>
+    <p>However, no separate App-specific encryption feature is applied to data stored within the App. Users are encouraged to manage their device lock and security settings appropriately. In particular, exported PDFs and existing ZIP backups are not encrypted and should be stored in a secure location.</p>
 
     <h2>Article 9. Privacy-Related Inquiries</h2>
     <p>Inquiries about personal information processing, use of the App, and information deletion can be sent to the contact below.</p>
